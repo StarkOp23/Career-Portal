@@ -1,0 +1,68 @@
+/* ===== Global Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* ===== Professional Background ===== */
+body {
+  /* background: linear-gradient(135deg, #cedef4, #eef1f6); */
+  background-image: url('./components/desk-workspace-with-various-elements.jpg');
+  background-size: cover;
+  /* ✅ Ensures it fills the screen without stretching */
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  /* ✅ Prevents tiling */
+  color: #090909;
+}
+
+
+/* ===== Frosted Glass Navbar Support ===== */
+.MuiAppBar-root {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* ===== Main Container ===== */
+.app-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== Buttons ===== */
+button,
+.MuiButton-root {
+  font-weight: 500;
+  border-radius: 6px;
+}
+
+/* ===== Links ===== */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 768px) {
+  .app-container {
+    padding: 1rem;
+  }
+}
+
+.css-zjhuaj-MuiGrid-root{
+  justify-content: space-around !important;
+}
+.css-sk5e6z-MuiButtonBase-root-MuiButton-root{
+  color: black !important;
+}
